@@ -1,0 +1,18 @@
+{
+    "name:" "projeto-2",
+
+    "version":"1.0.0",
+    "main":"index.js",
+    "scripts":{
+
+        "test":"echo/error:no test specified\"&&exit1"
+},
+
+"Keywords":[],
+"Author":"",
+"License":"ISC",
+"Description":"",
+"Dependencies":{
+"Express":"^5.1.5"
+}
+}
